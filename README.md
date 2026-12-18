@@ -1,20 +1,28 @@
 # Arithmetic Policy Composition (APC)
 
-Choose a functional split for each of 100 radio units over five time slots.
-APC mixes the four-action probability distributions of frozen specialists
-using an operator's preference vector. It applies the physical filter once
-after composition. Changing the preference does not retrain the specialists.
+APC selects a functional split for each of 100 radio units in each of five
+time slots. It uses the operator's preferences to weight the action
+probabilities of three frozen specialists, then applies a physical
+feasibility filter. Operators can change preferences without retraining.
 
-This folder is a standalone CPU project. It includes the 27 selected
-specialists, 54 selected learned baselines and paper result CSVs. **Start
-with evaluation; training is optional.** No external traffic files or model
-downloads are needed after installing the Python packages.
+## Related paper and citation
 
-This release uses **collective KPI calibration** for all five bound
-methods. The included checkpoints, target values and guard parameters
-belong together. Start from a clean checkout to avoid mixing model versions.
+This repository accompanies our paper on Arithmetic Policy Composition
+for intent-based functional split selection in Open RAN. The paper studies
+how operator preferences and KPI bounds affect the trade-offs among
+O-DU utilisation, controllable energy consumption and DU–CU load balancing.
+
+**If you use the code, trained models or experimental results in your
+research, please cite the accompanying APC paper.** To help others
+reproduce your work, please also link to this repository and identify
+the commit you used.
 
 ## Quick start
+
+The project runs on CPU and includes 27 specialist checkpoints, 54 learned
+baseline checkpoints and [paper results](paper/). You can evaluate the
+models without training or downloading additional data. Keep the
+`paper/` folder in place because the launcher reads its checkpoint registry.
 
 Run from this directory. Use Python 3.11 (tested on Windows, CPU).
 On Windows choose a short checkout path such as C:\src\APC.
@@ -94,6 +102,9 @@ python apc.py evaluate BC-LG-PMoE --intent 0.15 0.50 0.35 --mask E+L --level mod
 - [Intent bank](paper/final_intent_request_bank.csv) · [Bound bank](paper/final_kpi_bound_request_bank.csv) · [Expansion requests](paper/final_two_to_three_request_bank.csv) · [Per-slot targets](results/kpi_bounds/per_ts_kpi_bounds.csv)
 
 ## KPI-bound methods
+
+All five methods use the same **collective KPI calibration**. Use the
+bundled checkpoints, target values and guard parameters together.
 
 For each slot and objective, the [calibration inputs](paper/kpi_bound/APC_bound_calibration.csv)
 give equal weight to APC, PC-MORL and LG-PMoE. B is the mean under
@@ -181,12 +192,13 @@ Replace the example filenames with real checkpoint paths. APC-2 takes two.
 [Paper data](paper/) contains retained summaries, banks and the selected
 registry. [Study data](paper/study_data/) includes the geometric comparator,
 guard sensitivity, warm starts, latency and other figure inputs. For total
-incremental training cost use `expansion_cost.csv`: LG-PMoE full combines
-27M gate and 9M new-specialist interactions; the earlier X1 series lists
-only the 27M gate component. These CSVs are reference data, not outputs of
-the single-case CLI. The package does not automate the full historical
-training sweep, checkpoint selection, held-out evaluation, warm-start
-experiments or manuscript rendering.
+incremental training cost, use [expansion_cost.csv](paper/study_data/expansion_cost.csv).
+Full LG-PMoE training requires 27M gate interactions and 9M new-specialist
+interactions. The X1 series lists only the 27M gate component. These CSVs
+contain the study results. The CLI supports single-cell training and
+single-case evaluation. Full training sweeps, checkpoint selection,
+held-out evaluation, warm-start experiments and manuscript rendering
+are outside its scope.
 
 Paper comparisons average 20 paired macros per cell, then give nine
 cells equal weight. Cell SD is the sample SD of those nine means.
@@ -232,8 +244,8 @@ macro utility. Bound-conditioned training also uses constraint costs.
 
 - [Simulator](common/env.py), [topology](common/topology.py), [physical filter](baselines/common/masking.py), [accounting](baselines/common/accounting.py).
 - [Shared learned trainer](results/learned_baselines/source/train_cell.py) and [sequential PPO](results/learned_baselines/source/probability_contract.py).
-- [Specialist trainer](results/learned_baselines/source/specialists/train.py) is the prospective release version with additional diagnostics. The included specialist weights are retained historical selections.
-- [Intent evaluator](methods/conditioned_baselines_unified/core.py), [two-objective evaluator](results/objective_expansion/stage6_core.py), [bound controllers](methods/kpi_bound/paired.py). Use the root launcher, not internal development entry points. The results tree retains historical import and checkpoint paths; some historical metadata references files outside this compact distribution.
+- [Specialist trainer](results/learned_baselines/source/specialists/train.py) includes additional diagnostics and explicit fallback handling. The bundled specialist weights come from the original training runs used in the paper.
+- [Intent evaluator](methods/conditioned_baselines_unified/core.py), [two-objective evaluator](results/objective_expansion/stage6_core.py), [bound controllers](methods/kpi_bound/paired.py). Run these through `apc.py`. Some checkpoint metadata refers to files in the training environment. The launcher uses the local registry to find the models.
 
 ```sh
 python smoke_test.py
@@ -242,7 +254,7 @@ python check_release.py
 ```
 
 The first two checks exercise six learned families and synthetic PPO
-fallback branches. The release check loads the trusted weights, checks
+fallback branches. The third check loads the trusted weights, verifies
 both bound request banks and the guard setting, and reconstructs the
 two aggregate tables from the included cell data. Keep the directory structure intact. The
 `runs/` directory is ignored by Git; the selected .pt files are part of
