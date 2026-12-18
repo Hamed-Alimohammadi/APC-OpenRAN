@@ -1,0 +1,14 @@
+{
+  "replay": "sequential",
+  "tested_collected_sequences": 90,
+  "retained_fallback_sequences": 10,
+  "saved_failure_sequences": 2,
+  "fresh_corrected_collection": true,
+  "historical_denominators_preserved": true,
+  "all_sequential_probability_pass": true,
+  "all_batched_probability_pass": false,
+  "median_update_speedup": 13.899009903035779,
+  "wall_seconds": 37.19475909974426,
+  "seed_2026_accessed": false,
+  "wording": "sequential retained; batched acceptance criteria not all met"
+}
