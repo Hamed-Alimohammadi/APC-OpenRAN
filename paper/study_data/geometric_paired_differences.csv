@@ -1,0 +1,19 @@
+scope,metric,direction,mean,sample_sd,ci95_low,ci95_high
+primary seven,odu_utilisation,geometric minus arithmetic,-0.022236850797095236,0.01711910262346344,-0.03392707984532925,-0.0033347979421387433
+all nineteen supplementary,odu_utilisation,geometric minus arithmetic,-0.014305362176542215,0.011956478877481724,-0.022046460722863117,-0.0024385537447794586
+primary seven,controllable_energy_mj,geometric minus arithmetic,-1.4204260864282765,1.9847446166272167,-2.9517634141125875,0.3728597456175556
+all nineteen supplementary,controllable_energy_mj,geometric minus arithmetic,-1.3671097132398782,1.7741112333682028,-2.6079313252196337,0.45806688959502656
+primary seven,du_cu_load_imbalance,geometric minus arithmetic,-0.03885479246188714,0.027185736449974077,-0.0571908977021039,-0.008647199506653167
+all nineteen supplementary,du_cu_load_imbalance,geometric minus arithmetic,-0.025485583563680445,0.01876831752932359,-0.03731036785782679,-0.0067795224494447085
+primary seven,normalized_requested_utility,geometric minus arithmetic,0.0035625885314546917,0.0031646121453311545,0.0006739162606792925,0.006198967125392575
+all nineteen supplementary,normalized_requested_utility,geometric minus arithmetic,0.0035569274824001603,0.002269357012627393,0.0017229199040074011,0.005425485349682183
+primary seven,five_slot_feasible,geometric minus arithmetic,0.0,0.0,0.0,0.0
+all nineteen supplementary,five_slot_feasible,geometric minus arithmetic,0.0,0.0,0.0,0.0
+primary seven,ts_feasibility,geometric minus arithmetic,0.0,0.0,0.0,0.0
+all nineteen supplementary,ts_feasibility,geometric minus arithmetic,0.0,0.0,0.0,0.0
+primary seven,fallback_rate,geometric minus arithmetic,0.0,0.0,0.0,0.0
+all nineteen supplementary,fallback_rate,geometric minus arithmetic,0.0,0.0,0.0,0.0
+primary seven,intervention_rate,geometric minus arithmetic,-0.03606031746031745,0.02414113558715997,-0.05860162698412697,-0.016283928571428567
+all nineteen supplementary,intervention_rate,geometric minus arithmetic,-0.02822339181286549,0.018442949788234828,-0.045016447368421045,-0.01267877192982456
+primary seven,unsafe_probability_mass,geometric minus arithmetic,-0.008564646076040834,0.015757168583459907,-0.022944890434491428,0.0051382985280508785
+all nineteen supplementary,unsafe_probability_mass,geometric minus arithmetic,-0.006579599085169061,0.01217910294389416,-0.017854817786303406,0.0039724063268560365

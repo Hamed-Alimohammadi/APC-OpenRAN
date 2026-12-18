@@ -1,0 +1,20 @@
+request_id,request_name,weight_utilisation,weight_energy,weight_load_balancing,reporting_role,method_scope
+INT01,Balanced,0.3333333333333333,0.3333333333333333,0.3333333333333333,primary,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT02,Utilisation > Energy Consumption > Load-Balancing,0.5,0.35,0.15,primary,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT03,Utilisation > Load-Balancing > Energy Consumption,0.5,0.15,0.35,primary,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT04,Energy Consumption > Utilisation > Load-Balancing,0.35,0.5,0.15,primary,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT05,Energy Consumption > Load-Balancing > Utilisation,0.15,0.5,0.35,primary,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT06,Load-Balancing > Utilisation > Energy Consumption,0.35,0.15,0.5,primary,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT07,Load-Balancing > Energy Consumption > Utilisation,0.15,0.35,0.5,primary,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT08,Near-balanced Utilisation,0.4,0.3,0.3,supplementary held-out interior,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT09,Near-balanced Energy Consumption,0.3,0.4,0.3,supplementary held-out interior,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT10,Near-balanced Load-Balancing,0.3,0.3,0.4,supplementary held-out interior,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT11,Moderate Utilisation,0.6,0.25,0.15,supplementary held-out interior,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT12,Moderate Energy Consumption,0.15,0.6,0.25,supplementary held-out interior,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT13,Moderate Load-Balancing,0.25,0.15,0.6,supplementary held-out interior,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT14,Strong Utilisation,0.8,0.15,0.05,supplementary held-out interior,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT15,Strong Energy Consumption,0.05,0.8,0.15,supplementary held-out interior,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT16,Strong Load-Balancing,0.15,0.05,0.8,supplementary held-out interior,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT17,Utilisation only,1.0,0.0,0.0,boundary diagnostic,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT18,Energy Consumption only,0.0,1.0,0.0,boundary diagnostic,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners
+INT19,Load-Balancing only,0.0,0.0,1.0,boundary diagnostic,APC-3;PC-MORL-3;LG-PMoE-3; matching specialist at corners

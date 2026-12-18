@@ -1,0 +1,12 @@
+method,budget,adaptation_interactions,new_specialist_historical_interactions,total_scientific_increment,newly_executed_specialist_interactions
+PC-MORL warm,0,0,0,0,0
+LG-PMoE warm,0,0,9000000,9000000,0
+PC-MORL warm,200,900000,0,900000,0
+LG-PMoE warm,200,900000,9000000,9900000,0
+PC-MORL warm,600,2700000,0,2700000,0
+LG-PMoE warm,600,2700000,9000000,11700000,0
+PC-MORL warm,2000,9000000,0,9000000,0
+LG-PMoE warm,2000,9000000,9000000,18000000,0
+APC,6000,0,9000000,9000000,0
+PC-MORL full,6000,27000000,0,27000000,0
+LG-PMoE full,6000,27000000,9000000,36000000,0

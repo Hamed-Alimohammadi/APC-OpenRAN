@@ -1,0 +1,8 @@
+mask,status,evidence,eta_min,eta_max
+U,proven feasible,placement_U+E.csv,0.1,0.5
+E,proven feasible,placement_U+E.csv,0.1,0.5
+L,proven feasible,placement_E+L.csv,0.1,0.5
+U+E,proven feasible,placement_U+E.csv,0.1,0.5
+U+L,proven infeasible,UL_test.csv,0.1,0.5
+E+L,proven feasible,placement_E+L.csv,0.1,0.5
+U+E+L,proven infeasible,UL_test.csv,0.1,0.5

@@ -1,0 +1,577 @@
+method,budget,role,metric,direction,mean,sample_sd,ci95_low,ci95_high
+LG-PMoE-3 warm,0,primary retention,odu_utilisation,adapted minus own original two-objective,-0.022614055986205747,0.0005504149603103996,-0.0257132786650459,-0.01963413289132223
+LG-PMoE-3 warm,0,primary retention,controllable_energy_mj,adapted minus own original two-objective,1.156790889280857,0.027057284471247736,1.0033061707362105,1.330933154312437
+LG-PMoE-3 warm,0,primary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.03674783573971856,0.0008944247976698765,-0.041784073748966075,-0.03190546309289337
+LG-PMoE-3 warm,0,primary retention,normalized_requested_utility,adapted minus own original two-objective,-0.012428317095151816,0.000307291521906671,-0.014116642576559646,-0.01079742923946312
+LG-PMoE-3 warm,0,primary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,primary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,primary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,primary retention,intervention_rate,adapted minus own original two-objective,-0.015400000000000039,1.8399521000200487e-18,-0.017400000000000044,-0.013600000000000027
+LG-PMoE-3 warm,0,primary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.039510683778512246,0.006494226365543731,-0.046691434644154456,-0.03391044015906061
+LG-PMoE-3 warm,0,supplementary retention,odu_utilisation,adapted minus own original two-objective,-0.02262148191310742,0.0005386705574642213,-0.025722511572804703,-0.019637150400159568
+LG-PMoE-3 warm,0,supplementary retention,controllable_energy_mj,adapted minus own original two-objective,1.1570217374028007,0.02673496898870416,1.0037582116656312,1.330932995025064
+LG-PMoE-3 warm,0,supplementary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.0367599028852251,0.0008753401231577834,-0.04179907417257628,-0.031910362083360025
+LG-PMoE-3 warm,0,supplementary retention,normalized_requested_utility,adapted minus own original two-objective,-0.012427370677813018,0.0003082613863983661,-0.014114444982637595,-0.010796420301955597
+LG-PMoE-3 warm,0,supplementary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,supplementary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,supplementary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,supplementary retention,intervention_rate,adapted minus own original two-objective,-0.015400000000000039,1.8399521000200487e-18,-0.017400000000000044,-0.013600000000000027
+LG-PMoE-3 warm,0,supplementary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.03957980123978902,0.006480122187210813,-0.04676973768642419,-0.03401930609157417
+LG-PMoE-3 warm,0,acquisition,odu_utilisation,warm minus APC-3,0.0945025805881402,0.00480945875636653,0.08907737606007525,0.09918031872910475
+LG-PMoE-3 warm,0,acquisition,controllable_energy_mj,warm minus APC-3,-1.7808426479444166,0.8627802643203568,-2.457028765660548,-1.1284812341878192
+LG-PMoE-3 warm,0,acquisition,du_cu_load_imbalance,warm minus APC-3,0.1471833416851857,0.007594738562103161,0.13844606569250414,0.15478223811520456
+LG-PMoE-3 warm,0,acquisition,normalized_requested_utility,warm minus APC-3,-0.07542529818769528,0.0023146740845545327,-0.07729032483056268,-0.07246007686543673
+LG-PMoE-3 warm,0,acquisition,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,acquisition,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,acquisition,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,acquisition,intervention_rate,warm minus APC-3,0.16616666666666663,0.015385056416454889,0.1507469097222222,0.17728343749999995
+LG-PMoE-3 warm,0,acquisition,unsafe_probability_mass,warm minus APC-3,0.18274895163804475,0.014009244509746254,0.1680870580458958,0.19426656390004796
+LG-PMoE-3 warm,0,primary retention,odu_utilisation,warm minus APC-3,0.013849724506172858,0.014515166413990166,-4.575845355786705e-05,0.022593231761203036
+LG-PMoE-3 warm,0,primary retention,controllable_energy_mj,warm minus APC-3,5.37147955319145,1.6466480319295438,4.1311020350021455,6.777269630753065
+LG-PMoE-3 warm,0,primary retention,du_cu_load_imbalance,warm minus APC-3,0.022155997829569462,0.023269930456704092,-0.00034294058446603505,0.0358982106226233
+LG-PMoE-3 warm,0,primary retention,normalized_requested_utility,warm minus APC-3,-0.011439284294208325,0.0014686545889063493,-0.013386897622913325,-0.00943845110471786
+LG-PMoE-3 warm,0,primary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,primary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,primary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,primary retention,intervention_rate,warm minus APC-3,0.030901111111111077,0.025977219681118893,0.013531291666666619,0.05258031944444438
+LG-PMoE-3 warm,0,primary retention,unsafe_probability_mass,warm minus APC-3,0.020082662238146788,0.020598419574504416,0.0014549754160319743,0.03662599264690769
+LG-PMoE-3 warm,0,supplementary retention,odu_utilisation,warm minus APC-3,0.011161583209479287,0.012770494101690276,-0.0025145393879601506,0.01980435377464247
+LG-PMoE-3 warm,0,supplementary retention,controllable_energy_mj,warm minus APC-3,6.1769917154827425,1.0849000723993376,4.995201178783812,6.786408914927227
+LG-PMoE-3 warm,0,supplementary retention,du_cu_load_imbalance,warm minus APC-3,0.017633811641180722,0.020115719173879852,-0.004204769787324981,0.030334997839430722
+LG-PMoE-3 warm,0,supplementary retention,normalized_requested_utility,warm minus APC-3,-0.02137340722949772,0.0017764005622224544,-0.023407580329483577,-0.01894935689293081
+LG-PMoE-3 warm,0,supplementary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,supplementary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,supplementary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,supplementary retention,intervention_rate,warm minus APC-3,0.0401407407407407,0.020417250180625977,0.025907037037037006,0.05870018518518514
+LG-PMoE-3 warm,0,supplementary retention,unsafe_probability_mass,warm minus APC-3,0.02644663849914086,0.016834296878477373,0.012205279752632211,0.04002118974391392
+LG-PMoE-3 warm,0,acquisition,odu_utilisation,warm minus LG-PMoE-3,0.14267732818854142,0.0119870271564047,0.13284812021271017,0.1517134396837455
+LG-PMoE-3 warm,0,acquisition,controllable_energy_mj,warm minus LG-PMoE-3,0.5292827126011203,2.319563394683249,-1.611009842232389,2.7020028670848717
+LG-PMoE-3 warm,0,acquisition,du_cu_load_imbalance,warm minus LG-PMoE-3,0.21828548134052078,0.019765564184881283,0.20181368215572695,0.23420570486179845
+LG-PMoE-3 warm,0,acquisition,normalized_requested_utility,warm minus LG-PMoE-3,-0.08364530259288304,0.0015612521172783504,-0.08553856410304332,-0.08190925575935419
+LG-PMoE-3 warm,0,acquisition,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,acquisition,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,acquisition,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,acquisition,intervention_rate,warm minus LG-PMoE-3,0.23578194444444436,0.01418400440294553,0.22035489583333326,0.24584600694444436
+LG-PMoE-3 warm,0,acquisition,unsafe_probability_mass,warm minus LG-PMoE-3,0.21060541422854714,0.010421037712306408,0.20110603962226112,0.22034936111382702
+LG-PMoE-3 warm,0,primary retention,odu_utilisation,warm minus LG-PMoE-3,-0.011029108403250582,0.009588180976622132,-0.018213020287013295,-0.0010339486381245738
+LG-PMoE-3 warm,0,primary retention,controllable_energy_mj,warm minus LG-PMoE-3,2.4668312376767907,1.2290672476821614,1.6117993359668479,3.794696587031435
+LG-PMoE-3 warm,0,primary retention,du_cu_load_imbalance,warm minus LG-PMoE-3,-0.018586517136395017,0.015291863437088925,-0.029936669380048908,-0.002257132684712706
+LG-PMoE-3 warm,0,primary retention,normalized_requested_utility,warm minus LG-PMoE-3,-0.01316766408005012,0.0012073671057483977,-0.015082020420399462,-0.011286698726813083
+LG-PMoE-3 warm,0,primary retention,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,primary retention,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,primary retention,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,primary retention,intervention_rate,warm minus LG-PMoE-3,0.017860555555555515,0.018527296153993372,0.007705069444444398,0.03492512499999995
+LG-PMoE-3 warm,0,primary retention,unsafe_probability_mass,warm minus LG-PMoE-3,-0.00465664807703889,0.020202510894805275,-0.018192414593181175,0.01260658195793743
+LG-PMoE-3 warm,0,supplementary retention,odu_utilisation,warm minus LG-PMoE-3,0.019003802847738057,0.01762743522211817,0.0049736408621900855,0.03589235029067428
+LG-PMoE-3 warm,0,supplementary retention,controllable_energy_mj,warm minus LG-PMoE-3,3.3065349274658615,2.355862943070211,1.0715557159125175,5.906654443740513
+LG-PMoE-3 warm,0,supplementary retention,du_cu_load_imbalance,warm minus LG-PMoE-3,0.02784255985882537,0.026998989035195355,0.005897530005220952,0.053442938370737644
+LG-PMoE-3 warm,0,supplementary retention,normalized_requested_utility,warm minus LG-PMoE-3,-0.01598641250440039,0.004638801017766308,-0.020744983993903763,-0.011332919081797376
+LG-PMoE-3 warm,0,supplementary retention,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,supplementary retention,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,supplementary retention,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,0,supplementary retention,intervention_rate,warm minus LG-PMoE-3,0.07368148148148145,0.01815707018025937,0.0575767592592592,0.09193361111111108
+LG-PMoE-3 warm,0,supplementary retention,unsafe_probability_mass,warm minus LG-PMoE-3,0.0486614288586899,0.022417624864857492,0.028746514820871732,0.06933008944574792
+LG-PMoE-3 warm,200,primary retention,odu_utilisation,adapted minus own original two-objective,-0.19040225603720173,0.08312488642379252,-0.2342233636730495,-0.11947016225650804
+LG-PMoE-3 warm,200,primary retention,controllable_energy_mj,adapted minus own original two-objective,3.5851844946625784,1.259323446961853,2.371452780953505,4.6511661147411925
+LG-PMoE-3 warm,200,primary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.29513857172621627,0.12730511133035738,-0.36152788139780034,-0.18676639729002129
+LG-PMoE-3 warm,200,primary retention,normalized_requested_utility,adapted minus own original two-objective,-0.09690437649825567,0.044117491022643764,-0.1206627691931264,-0.056322128742665144
+LG-PMoE-3 warm,200,primary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,primary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,primary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,primary retention,intervention_rate,adapted minus own original two-objective,-0.26916555555555555,0.11690599448500394,-0.3306190694444444,-0.16314925000000002
+LG-PMoE-3 warm,200,primary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.2782668312547545,0.08423637516599243,-0.32373735510125007,-0.19946504973330478
+LG-PMoE-3 warm,200,supplementary retention,odu_utilisation,adapted minus own original two-objective,-0.19210256621931437,0.07975788910321469,-0.23417162532971963,-0.12180330671386244
+LG-PMoE-3 warm,200,supplementary retention,controllable_energy_mj,adapted minus own original two-objective,3.8899485863708856,1.7005227274518637,2.4467923051819853,5.541244303467645
+LG-PMoE-3 warm,200,supplementary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.29775708514849347,0.12243025142957469,-0.3614352905685925,-0.1894852296774807
+LG-PMoE-3 warm,200,supplementary retention,normalized_requested_utility,adapted minus own original two-objective,-0.09626735023762162,0.04425160305230453,-0.12050683478179872,-0.05507433230469079
+LG-PMoE-3 warm,200,supplementary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,supplementary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,supplementary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,supplementary retention,intervention_rate,adapted minus own original two-objective,-0.2679185185185185,0.11783418801093987,-0.3303444444444444,-0.16165111111111116
+LG-PMoE-3 warm,200,supplementary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.2804770807998531,0.07978239484928606,-0.323701394534436,-0.20471828022233698
+LG-PMoE-3 warm,200,acquisition,odu_utilisation,warm minus APC-3,-0.08140236994626725,0.07526987181388252,-0.12146743383779733,-0.009249573201738567
+LG-PMoE-3 warm,200,acquisition,controllable_energy_mj,warm minus APC-3,0.9965105286292159,2.436380945915695,-0.8784020925071743,3.574363246747181
+LG-PMoE-3 warm,200,acquisition,du_cu_load_imbalance,warm minus APC-3,-0.12292250104563117,0.11451620111837947,-0.1835277704300672,-0.01200102293841344
+LG-PMoE-3 warm,200,acquisition,normalized_requested_utility,warm minus APC-3,-0.011750155631762339,0.023310155072707135,-0.035655815214526966,-0.001618240961018005
+LG-PMoE-3 warm,200,acquisition,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,acquisition,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,acquisition,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,acquisition,intervention_rate,warm minus APC-3,-0.10179583333333332,0.1090484532501493,-0.15607920138888884,0.0043473263888888685
+LG-PMoE-3 warm,200,acquisition,unsafe_probability_mass,warm minus APC-3,-0.06352152205405835,0.07720807022403994,-0.10505541091902809,0.010183000206374573
+LG-PMoE-3 warm,200,primary retention,odu_utilisation,warm minus APC-3,-0.15393847554482312,0.08841284002955031,-0.20663005675464252,-0.07792802201858957
+LG-PMoE-3 warm,200,primary retention,controllable_energy_mj,warm minus APC-3,7.799873158573171,1.900390554410953,6.090598284266716,9.425272896472515
+LG-PMoE-3 warm,200,primary retention,du_cu_load_imbalance,warm minus APC-3,-0.23623473815692822,0.13510290890728074,-0.314603927554774,-0.1199087646812866
+LG-PMoE-3 warm,200,primary retention,normalized_requested_utility,warm minus APC-3,-0.09591534369731218,0.04448209579221316,-0.1203649538016479,-0.055540153660171405
+LG-PMoE-3 warm,200,primary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,primary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,primary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,primary retention,intervention_rate,warm minus APC-3,-0.22286444444444445,0.1344559275944269,-0.3000557083333333,-0.10156633333333334
+LG-PMoE-3 warm,200,primary retention,unsafe_probability_mass,warm minus APC-3,-0.21867348523809546,0.09867836888958777,-0.2673457148507698,-0.12841471351661987
+LG-PMoE-3 warm,200,supplementary retention,odu_utilisation,warm minus APC-3,-0.15831950109672768,0.08610516089080081,-0.21081171545502214,-0.08002857753810717
+LG-PMoE-3 warm,200,supplementary retention,controllable_energy_mj,warm minus APC-3,8.909918564450827,2.004709474539797,7.102025779081931,10.837030952358148
+LG-PMoE-3 warm,200,supplementary retention,du_cu_load_imbalance,warm minus APC-3,-0.24336337062208765,0.1314705675905894,-0.3220301279585397,-0.12383009601596354
+LG-PMoE-3 warm,200,supplementary retention,normalized_requested_utility,warm minus APC-3,-0.10521338678930632,0.04419911701149429,-0.12944142192422495,-0.06507546706075788
+LG-PMoE-3 warm,200,supplementary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,supplementary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,supplementary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,supplementary retention,intervention_rate,warm minus APC-3,-0.21237777777777775,0.13334176015037447,-0.2874766666666667,-0.08866638888888889
+LG-PMoE-3 warm,200,supplementary retention,unsafe_probability_mass,warm minus APC-3,-0.21445064106092326,0.09332236783960511,-0.26198799036170595,-0.12567112267883718
+LG-PMoE-3 warm,200,acquisition,odu_utilisation,warm minus LG-PMoE-3,-0.033227622345866015,0.07781518855886549,-0.07694171755697268,0.03630238658608803
+LG-PMoE-3 warm,200,acquisition,controllable_energy_mj,warm minus LG-PMoE-3,3.306635889174753,2.4073325300053257,1.2098260536432122,5.775606589779037
+LG-PMoE-3 warm,200,acquisition,du_cu_load_imbalance,warm minus LG-PMoE-3,-0.05182036139029608,0.11880825379760765,-0.11642802979337062,0.05555632692664633
+LG-PMoE-3 warm,200,acquisition,normalized_requested_utility,warm minus LG-PMoE-3,-0.019970160036950096,0.022506772707712307,-0.043071562178517354,-0.011103827468619409
+LG-PMoE-3 warm,200,acquisition,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,acquisition,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,acquisition,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,acquisition,intervention_rate,warm minus LG-PMoE-3,-0.03218055555555556,0.11121324289384457,-0.09123947916666665,0.07326684027777776
+LG-PMoE-3 warm,200,acquisition,unsafe_probability_mass,warm minus LG-PMoE-3,-0.03566505946355594,0.08380873138189929,-0.08252580107240809,0.043409879805512294
+LG-PMoE-3 warm,200,primary retention,odu_utilisation,warm minus LG-PMoE-3,-0.17881730845424657,0.08715222864867925,-0.22474525609259188,-0.10066064677648792
+LG-PMoE-3 warm,200,primary retention,controllable_energy_mj,warm minus LG-PMoE-3,4.895224843058513,0.9785041203845115,4.003714884369681,5.661027377128841
+LG-PMoE-3 warm,200,primary retention,du_cu_load_imbalance,warm minus LG-PMoE-3,-0.2769772531228927,0.1342556963616045,-0.3472462009816989,-0.15601519114808582
+LG-PMoE-3 warm,200,primary retention,normalized_requested_utility,warm minus LG-PMoE-3,-0.09764372348315398,0.043521194403282185,-0.12089595443388065,-0.05732966017001782
+LG-PMoE-3 warm,200,primary retention,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,primary retention,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,primary retention,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,primary retention,intervention_rate,warm minus LG-PMoE-3,-0.23590499999999998,0.12745067528754014,-0.3053185833333332,-0.11343772222222225
+LG-PMoE-3 warm,200,primary retention,unsafe_probability_mass,warm minus LG-PMoE-3,-0.24341279555328113,0.0962488720624255,-0.29629974728881936,-0.1464510335260473
+LG-PMoE-3 warm,200,supplementary retention,odu_utilisation,warm minus LG-PMoE-3,-0.1504772814584689,0.07874369308032726,-0.1979829145026083,-0.07970602412683961
+LG-PMoE-3 warm,200,supplementary retention,controllable_energy_mj,warm minus LG-PMoE-3,6.039461776433947,2.5754521377535,3.8410005453392104,8.444095032411894
+LG-PMoE-3 warm,200,supplementary retention,du_cu_load_imbalance,warm minus LG-PMoE-3,-0.233154622404443,0.12169001822385409,-0.3073431614242495,-0.12430355229971599
+LG-PMoE-3 warm,200,supplementary retention,normalized_requested_utility,warm minus LG-PMoE-3,-0.099826392064209,0.04220076198630542,-0.12371984657319911,-0.05827210227312144
+LG-PMoE-3 warm,200,supplementary retention,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,supplementary retention,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,supplementary retention,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,200,supplementary retention,intervention_rate,warm minus LG-PMoE-3,-0.17883703703703702,0.11989339760855662,-0.24630027777777777,-0.07325175925925928
+LG-PMoE-3 warm,200,supplementary retention,unsafe_probability_mass,warm minus LG-PMoE-3,-0.1922358507013742,0.0825458323328238,-0.24029444432874134,-0.11635774115874169
+LG-PMoE-3 warm,600,primary retention,odu_utilisation,adapted minus own original two-objective,-0.05135526910871268,0.03505186242158697,-0.082455288765982,-0.02171148868929597
+LG-PMoE-3 warm,600,primary retention,controllable_energy_mj,adapted minus own original two-objective,2.178684038838725,2.002893454759864,0.5822421504833044,3.962567495459013
+LG-PMoE-3 warm,600,primary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.08145526944471727,0.05460251648681729,-0.12879530727741786,-0.0348933489834087
+LG-PMoE-3 warm,600,primary retention,normalized_requested_utility,adapted minus own original two-objective,-0.013229659695858197,0.010338635823262846,-0.02216129779186274,-0.004940636318618498
+LG-PMoE-3 warm,600,primary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,primary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,primary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,primary retention,intervention_rate,adapted minus own original two-objective,-0.05330611111111112,0.046761532653572316,-0.09781962500000001,-0.020401097222222223
+LG-PMoE-3 warm,600,primary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.06445045943811406,0.04238721306510077,-0.10724226254035701,-0.03612093764179124
+LG-PMoE-3 warm,600,supplementary retention,odu_utilisation,adapted minus own original two-objective,-0.06848945208183593,0.028622197273589407,-0.09116326316948979,-0.0443030689796433
+LG-PMoE-3 warm,600,supplementary retention,controllable_energy_mj,adapted minus own original two-objective,1.324045813955247,1.5512157621976828,0.02992421098146182,2.5471010944651935
+LG-PMoE-3 warm,600,supplementary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.10764321132103599,0.044679731121681006,-0.14260966304909295,-0.06919402491596015
+LG-PMoE-3 warm,600,supplementary retention,normalized_requested_utility,adapted minus own original two-objective,-0.005372032636199552,0.006453714597055745,-0.01168735794836681,-0.0010951205346007862
+LG-PMoE-3 warm,600,supplementary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,supplementary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,supplementary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,supplementary retention,intervention_rate,adapted minus own original two-objective,-0.08848888888888887,0.036621733832369115,-0.11016694444444444,-0.054814814814814816
+LG-PMoE-3 warm,600,supplementary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.0951577236928822,0.030992670662657408,-0.11410590749921294,-0.06754623250595326
+LG-PMoE-3 warm,600,acquisition,odu_utilisation,warm minus APC-3,-0.04310733161375133,0.04839478171083547,-0.08534733408253589,-0.001428990184108267
+LG-PMoE-3 warm,600,acquisition,controllable_energy_mj,warm minus APC-3,1.1077641388236448,2.6329244274652726,-1.6685225116526305,2.8151145962866186
+LG-PMoE-3 warm,600,acquisition,du_cu_load_imbalance,warm minus APC-3,-0.06550757330515326,0.07545406499965486,-0.1282377800891115,0.00025092747805425186
+LG-PMoE-3 warm,600,acquisition,normalized_requested_utility,warm minus APC-3,-7.322187606394531e-05,0.006680773015922183,-0.008158213917070679,0.004451558433148797
+LG-PMoE-3 warm,600,acquisition,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,acquisition,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,acquisition,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,acquisition,intervention_rate,warm minus APC-3,-0.024508333333333323,0.05545872198085708,-0.08626124999999998,0.013112812499999998
+LG-PMoE-3 warm,600,acquisition,unsafe_probability_mass,warm minus APC-3,0.009971064306193867,0.05107094767011439,-0.04814103359537145,0.04774442846152871
+LG-PMoE-3 warm,600,primary retention,odu_utilisation,warm minus APC-3,-0.014891488616334072,0.039500776514863056,-0.047781190405568726,0.016778824913155074
+LG-PMoE-3 warm,600,primary retention,controllable_energy_mj,warm minus APC-3,6.393372702749318,1.747749888949492,5.007643809511147,7.526683155123529
+LG-PMoE-3 warm,600,primary retention,du_cu_load_imbalance,warm minus APC-3,-0.022551435875429255,0.06219526190364184,-0.07058439977229412,0.027503895484885982
+LG-PMoE-3 warm,600,primary retention,normalized_requested_utility,warm minus APC-3,-0.01224062689491471,0.010732950458822211,-0.021216332286578935,-0.004235743430935167
+LG-PMoE-3 warm,600,primary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,primary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,primary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,primary retention,intervention_rate,warm minus APC-3,-0.007005000000000002,0.0483627250576309,-0.057310375,0.03323356944444444
+LG-PMoE-3 warm,600,primary retention,unsafe_probability_mass,warm minus APC-3,-0.00485711342145504,0.039844695238280235,-0.050327529815223086,0.02059910577943482
+LG-PMoE-3 warm,600,supplementary retention,odu_utilisation,warm minus APC-3,-0.03470638695924923,0.031666254596910755,-0.05946336022262911,-0.008411842719962398
+LG-PMoE-3 warm,600,supplementary retention,controllable_energy_mj,warm minus APC-3,6.344015792035188,1.6085914807223682,4.94916769177497,7.825491326055716
+LG-PMoE-3 warm,600,supplementary retention,du_cu_load_imbalance,warm minus APC-3,-0.05324949679463019,0.049873696350841254,-0.0924961567593064,-0.010928636665686848
+LG-PMoE-3 warm,600,supplementary retention,normalized_requested_utility,warm minus APC-3,-0.014318069187884254,0.006854460886370747,-0.021565446293919648,-0.009404354945925841
+LG-PMoE-3 warm,600,supplementary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,supplementary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,supplementary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,supplementary retention,intervention_rate,warm minus APC-3,-0.03294814814814815,0.03802048830386318,-0.05983361111111109,-0.0004066666666666783
+LG-PMoE-3 warm,600,supplementary retention,unsafe_probability_mass,warm minus APC-3,-0.02913128395395232,0.02893471638775808,-0.047898369844539046,-0.002239127033832124
+LG-PMoE-3 warm,600,acquisition,odu_utilisation,warm minus LG-PMoE-3,0.005067415986649901,0.04824562540340224,-0.038390206905194416,0.04953196888108376
+LG-PMoE-3 warm,600,acquisition,controllable_energy_mj,warm minus LG-PMoE-3,3.4178894993691817,2.618363624866326,1.6902092436133438,5.868977899301844
+LG-PMoE-3 warm,600,acquisition,du_cu_load_imbalance,warm minus LG-PMoE-3,0.005594566350181814,0.07654716529581901,-0.06287416918877511,0.07644811007869522
+LG-PMoE-3 warm,600,acquisition,normalized_requested_utility,warm minus LG-PMoE-3,-0.008293226281251707,0.006960538358786322,-0.01602918027591327,-0.003680620537341591
+LG-PMoE-3 warm,600,acquisition,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,acquisition,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,acquisition,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,acquisition,intervention_rate,warm minus LG-PMoE-3,0.04510694444444444,0.0556686553100376,-0.016380208333333326,0.09843913194444444
+LG-PMoE-3 warm,600,acquisition,unsafe_probability_mass,warm minus LG-PMoE-3,0.03782752689669627,0.05185480752856362,-0.020782307633495225,0.08473042483900585
+LG-PMoE-3 warm,600,primary retention,odu_utilisation,warm minus LG-PMoE-3,-0.03977032152575751,0.038064864389625544,-0.07504546274427323,-0.013324622943010699
+LG-PMoE-3 warm,600,primary retention,controllable_energy_mj,warm minus LG-PMoE-3,3.4887243872346594,2.0997219273553096,1.9384845959374482,5.390947351435981
+LG-PMoE-3 warm,600,primary retention,du_cu_load_imbalance,warm minus LG-PMoE-3,-0.06329395084139373,0.05910290361110814,-0.11725000729935862,-0.02171913652987114
+LG-PMoE-3 warm,600,primary retention,normalized_requested_utility,warm minus LG-PMoE-3,-0.013969006680756502,0.010093487813932846,-0.02246717483081021,-0.005968382314003967
+LG-PMoE-3 warm,600,primary retention,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,primary retention,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,primary retention,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,primary retention,intervention_rate,warm minus LG-PMoE-3,-0.02004555555555556,0.047352610899799155,-0.06856298611111111,0.01204624999999999
+LG-PMoE-3 warm,600,primary retention,unsafe_probability_mass,warm minus LG-PMoE-3,-0.029596423736640717,0.04403014546052222,-0.07798344963488843,-0.004016909147628223
+LG-PMoE-3 warm,600,supplementary retention,odu_utilisation,warm minus LG-PMoE-3,-0.026864167320990458,0.03137921572602828,-0.0483771766561187,-0.005097500270289467
+LG-PMoE-3 warm,600,supplementary retention,controllable_energy_mj,warm minus LG-PMoE-3,3.4735590040183077,2.2743885981117615,1.7429683164816037,5.304216603871891
+LG-PMoE-3 warm,600,supplementary retention,du_cu_load_imbalance,warm minus LG-PMoE-3,-0.04304074857698554,0.048950680364826325,-0.07689659607487141,-0.009726784451587409
+LG-PMoE-3 warm,600,supplementary retention,normalized_requested_utility,warm minus LG-PMoE-3,-0.008931074462786922,0.007206004027348729,-0.014533063527950535,-0.003961763448651052
+LG-PMoE-3 warm,600,supplementary retention,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,supplementary retention,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,supplementary retention,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,600,supplementary retention,intervention_rate,warm minus LG-PMoE-3,0.0005925925925925933,0.03760647764007986,-0.025589166666666663,0.03467074074074074
+LG-PMoE-3 warm,600,supplementary retention,unsafe_probability_mass,warm minus LG-PMoE-3,-0.006916493594403273,0.033412600666987015,-0.03018411173135962,0.020018438814230207
+LG-PMoE-3 warm,2000,primary retention,odu_utilisation,adapted minus own original two-objective,-0.022264912334125902,0.01891807378441618,-0.04322757451251871,-0.009048159975744784
+LG-PMoE-3 warm,2000,primary retention,controllable_energy_mj,adapted minus own original two-objective,0.7712948188546747,2.1178830564374,-0.5321003491051359,2.9139629906532774
+LG-PMoE-3 warm,2000,primary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.035647894105248955,0.030590041021768658,-0.06954216771952558,-0.014694777001221952
+LG-PMoE-3 warm,2000,primary retention,normalized_requested_utility,adapted minus own original two-objective,-0.004080131754290246,0.007130916825809553,-0.011594657260961257,-0.00046374369489126613
+LG-PMoE-3 warm,2000,primary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,primary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,primary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,primary retention,intervention_rate,adapted minus own original two-objective,-0.025495,0.005046529748252754,-0.030445041666666665,-0.02096327777777778
+LG-PMoE-3 warm,2000,primary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.028019613106658736,0.004717611508865133,-0.03291262457836676,-0.023773431474297127
+LG-PMoE-3 warm,2000,supplementary retention,odu_utilisation,adapted minus own original two-objective,-0.05552630337355314,0.018869109598713133,-0.07235072323581963,-0.03450077997302569
+LG-PMoE-3 warm,2000,supplementary retention,controllable_energy_mj,adapted minus own original two-objective,0.12388720052076165,1.7862652934375352,-1.5621765657428754,1.7323720676662449
+LG-PMoE-3 warm,2000,supplementary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.08788514833119175,0.029019413201906544,-0.11326594105227117,-0.05589897196126199
+LG-PMoE-3 warm,2000,supplementary retention,normalized_requested_utility,adapted minus own original two-objective,-0.0007200122696711228,0.0031390433683487077,-0.0038769325789243885,0.001991483346250726
+LG-PMoE-3 warm,2000,supplementary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,supplementary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,supplementary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,supplementary retention,intervention_rate,adapted minus own original two-objective,-0.09173333333333332,0.019142550044918837,-0.10908888888888886,-0.06864805555555555
+LG-PMoE-3 warm,2000,supplementary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.09233977418267861,0.017258779931286692,-0.10665750320283852,-0.07135175707074368
+LG-PMoE-3 warm,2000,acquisition,odu_utilisation,warm minus APC-3,-0.04085377231925829,0.026235213305727288,-0.06909921634297092,-0.023440865366729367
+LG-PMoE-3 warm,2000,acquisition,controllable_energy_mj,warm minus APC-3,0.5687341079544996,1.8994608274941513,-1.2721267860726806,2.617719135185227
+LG-PMoE-3 warm,2000,acquisition,du_cu_load_imbalance,warm minus APC-3,-0.061384321388105595,0.041547637315100645,-0.10706155412565917,-0.0344074379659672
+LG-PMoE-3 warm,2000,acquisition,normalized_requested_utility,warm minus APC-3,0.005619805621012598,0.0018615048719052675,0.004103899749354785,0.007032107712283209
+LG-PMoE-3 warm,2000,acquisition,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,acquisition,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,acquisition,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,acquisition,intervention_rate,warm minus APC-3,-0.032602777777777765,0.026318179893031063,-0.053621006944444424,-0.008304062499999987
+LG-PMoE-3 warm,2000,acquisition,unsafe_probability_mass,warm minus APC-3,0.008581864930175886,0.02422534801146396,-0.011922278101436942,0.030917951920590464
+LG-PMoE-3 warm,2000,primary retention,odu_utilisation,warm minus APC-3,0.014198868158252696,0.031653964086435754,-0.01937686923688072,0.03049736873353519
+LG-PMoE-3 warm,2000,primary retention,controllable_energy_mj,warm minus APC-3,4.985983482765268,1.4183761965018227,3.545602182183002,6.398665070707224
+LG-PMoE-3 warm,2000,primary retention,du_cu_load_imbalance,warm minus APC-3,0.023255939464039067,0.05106921626523145,-0.03077030508854751,0.048954077980731696
+LG-PMoE-3 warm,2000,primary retention,normalized_requested_utility,warm minus APC-3,-0.003091098953346755,0.008059900540226046,-0.011339764714888555,0.0010186178325483305
+LG-PMoE-3 warm,2000,primary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,primary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,primary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,primary retention,intervention_rate,warm minus APC-3,0.020806111111111112,0.024594529978454783,0.0026499722222222202,0.03870118055555556
+LG-PMoE-3 warm,2000,primary retention,unsafe_probability_mass,warm minus APC-3,0.03157373291000029,0.01862711962136683,0.019311798350225905,0.04642852905682256
+LG-PMoE-3 warm,2000,supplementary retention,odu_utilisation,warm minus APC-3,-0.02174323825096643,0.026438582373952652,-0.04903567474623796,0.002274427456160373
+LG-PMoE-3 warm,2000,supplementary retention,controllable_energy_mj,warm minus APC-3,5.143857178600704,1.4298326345885468,3.7928917136940274,6.267709084591727
+LG-PMoE-3 warm,2000,supplementary retention,du_cu_load_imbalance,warm minus APC-3,-0.03349143380478592,0.04142593716425891,-0.07676889495870591,0.004520776875979165
+LG-PMoE-3 warm,2000,supplementary retention,normalized_requested_utility,warm minus APC-3,-0.009666048821355827,0.002409762979793336,-0.011880091155227222,-0.0072549030553850195
+LG-PMoE-3 warm,2000,supplementary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,supplementary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,supplementary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,supplementary retention,intervention_rate,warm minus APC-3,-0.03619259259259259,0.026976392857551178,-0.057181574074074065,-0.01215888888888889
+LG-PMoE-3 warm,2000,supplementary retention,unsafe_probability_mass,warm minus APC-3,-0.026313334443748723,0.023165010538476114,-0.042630182193874426,-0.005946141479658476
+LG-PMoE-3 warm,2000,acquisition,odu_utilisation,warm minus LG-PMoE-3,0.007320975281142942,0.021417472104837253,-0.016612218618015238,0.025374793474329634
+LG-PMoE-3 warm,2000,acquisition,controllable_energy_mj,warm minus LG-PMoE-3,2.8788594685000364,1.9916947600855346,1.3954711899020125,4.732412104675075
+LG-PMoE-3 warm,2000,acquisition,du_cu_load_imbalance,warm minus LG-PMoE-3,0.009717818267229486,0.03370246942810069,-0.02853738665224981,0.038650703303689665
+LG-PMoE-3 warm,2000,acquisition,normalized_requested_utility,warm minus LG-PMoE-3,-0.002600198784175162,0.003342036853212692,-0.0058085733703187765,-0.0002728035008103506
+LG-PMoE-3 warm,2000,acquisition,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,acquisition,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,acquisition,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,acquisition,intervention_rate,warm minus LG-PMoE-3,0.0370125,0.01959986148707434,0.0204534375,0.05838482638888888
+LG-PMoE-3 warm,2000,acquisition,unsafe_probability_mass,warm minus LG-PMoE-3,0.03643832752067829,0.017013654709261833,0.021624192405927306,0.054681829772379044
+LG-PMoE-3 warm,2000,primary retention,odu_utilisation,warm minus LG-PMoE-3,-0.010679964751170746,0.023894414936575726,-0.033747090251321596,0.006273871856595698
+LG-PMoE-3 warm,2000,primary retention,controllable_energy_mj,warm minus LG-PMoE-3,2.0813351672506086,1.8753560551956263,0.8771472852517588,4.1748686365835885
+LG-PMoE-3 warm,2000,primary retention,du_cu_load_imbalance,warm minus LG-PMoE-3,-0.017486575501925415,0.03865614686792628,-0.05518097757616969,0.010481019254119789
+LG-PMoE-3 warm,2000,primary retention,normalized_requested_utility,warm minus LG-PMoE-3,-0.004819478739188551,0.0068528527961566905,-0.012120074331794652,-0.0014827982745125468
+LG-PMoE-3 warm,2000,primary retention,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,primary retention,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,primary retention,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,primary retention,intervention_rate,warm minus LG-PMoE-3,0.0077655555555555525,0.0162106674840297,-0.002515680555555558,0.022308499999999995
+LG-PMoE-3 warm,2000,primary retention,unsafe_probability_mass,warm minus LG-PMoE-3,0.006834422594814616,0.019241444862949462,-0.005428081839013789,0.023456916006018107
+LG-PMoE-3 warm,2000,supplementary retention,odu_utilisation,warm minus LG-PMoE-3,-0.013901018612707657,0.019720750927451805,-0.030711865318663146,8.298711092060873e-07
+LG-PMoE-3 warm,2000,supplementary retention,controllable_energy_mj,warm minus LG-PMoE-3,2.2734003905838223,1.5477099602163624,1.0414272729869003,3.8616920601561766
+LG-PMoE-3 warm,2000,supplementary retention,du_cu_load_imbalance,warm minus LG-PMoE-3,-0.023282685587141274,0.030826495727918533,-0.04926858357044288,-0.0018717500483327243
+LG-PMoE-3 warm,2000,supplementary retention,normalized_requested_utility,warm minus LG-PMoE-3,-0.004279054096258493,0.0034169848650710934,-0.00764775345647992,-0.0015426426304236704
+LG-PMoE-3 warm,2000,supplementary retention,five_slot_feasible,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,supplementary retention,ts_feasibility,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,supplementary retention,fallback_rate,warm minus LG-PMoE-3,0.0,0.0,0.0,0.0
+LG-PMoE-3 warm,2000,supplementary retention,intervention_rate,warm minus LG-PMoE-3,-0.00265185185185185,0.021768772939893558,-0.01999259259259259,0.020226481481481484
+LG-PMoE-3 warm,2000,supplementary retention,unsafe_probability_mass,warm minus LG-PMoE-3,-0.0040985440841996715,0.02359718169110154,-0.02204413549490713,0.02024136836100404
+PC-MORL-3 warm,0,primary retention,odu_utilisation,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,controllable_energy_mj,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,du_cu_load_imbalance,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,normalized_requested_utility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,intervention_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,unsafe_probability_mass,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,odu_utilisation,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,controllable_energy_mj,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,du_cu_load_imbalance,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,normalized_requested_utility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,intervention_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,unsafe_probability_mass,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,acquisition,odu_utilisation,warm minus APC-3,0.11710072337181512,0.004411098667075761,0.11221708379870976,0.12115288959100012
+PC-MORL-3 warm,0,acquisition,controllable_energy_mj,warm minus APC-3,-2.9394657454329383,0.8673477028611156,-3.6321187566722397,-2.2711379156705793
+PC-MORL-3 warm,0,acquisition,du_cu_load_imbalance,warm minus APC-3,0.18390531869025684,0.006950938867574818,0.17606082468465586,0.19057962241918253
+PC-MORL-3 warm,0,acquisition,normalized_requested_utility,warm minus APC-3,-0.08347829638895114,0.0022555326133535864,-0.08520460837255463,-0.08069822991233601
+PC-MORL-3 warm,0,acquisition,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,acquisition,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,acquisition,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,acquisition,intervention_rate,warm minus APC-3,0.18155555555555555,0.015385319340698712,0.166025,0.19267152777777777
+PC-MORL-3 warm,0,acquisition,unsafe_probability_mass,warm minus APC-3,0.22054758072333105,0.012629408843594427,0.20921388688817302,0.23076467650183655
+PC-MORL-3 warm,0,primary retention,odu_utilisation,warm minus APC-3,0.036456176317897104,0.014336079427204397,0.02373775685508634,0.04461359194418621
+PC-MORL-3 warm,0,primary retention,controllable_energy_mj,warm minus APC-3,4.213154760159195,1.6426609242444996,2.9703249472561293,5.576282075728511
+PC-MORL-3 warm,0,primary retention,du_cu_load_imbalance,warm minus APC-3,0.05889147691912097,0.022980050512301228,0.03842016332696362,0.07156092580924404
+PC-MORL-3 warm,0,primary retention,normalized_requested_utility,warm minus APC-3,0.0009863385945926854,0.001221991081137251,-6.660370452435931e-06,0.0021969148496988823
+PC-MORL-3 warm,0,primary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,intervention_rate,warm minus APC-3,0.046290000000000005,0.025982247906022295,0.028705555555555554,0.06788531944444444
+PC-MORL-3 warm,0,primary retention,unsafe_probability_mass,warm minus APC-3,0.05788111057975825,0.02083760270993458,0.04302138392955253,0.07681579025679831
+PC-MORL-3 warm,0,supplementary retention,odu_utilisation,warm minus APC-3,0.03377500956367563,0.012576729009280618,0.020925330319669505,0.04175686823435952
+PC-MORL-3 warm,0,supplementary retention,controllable_energy_mj,warm minus APC-3,5.018080273208789,1.0917997527930257,3.8357341730347465,5.589007325388685
+PC-MORL-3 warm,0,supplementary retention,du_cu_load_imbalance,warm minus APC-3,0.05438062432474538,0.01979966969510828,0.034003654327436565,0.06588532751557977
+PC-MORL-3 warm,0,supplementary retention,normalized_requested_utility,warm minus APC-3,-0.008949698185490724,0.001853208308920897,-0.00998854716937014,-0.006921845130268116
+PC-MORL-3 warm,0,supplementary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,intervention_rate,warm minus APC-3,0.05552962962962964,0.020419118522467316,0.04201805555555555,0.07423712962962963
+PC-MORL-3 warm,0,supplementary retention,unsafe_probability_mass,warm minus APC-3,0.06430549291384459,0.017669008336615295,0.05358351250266354,0.08088937816894386
+PC-MORL-3 warm,0,acquisition,odu_utilisation,warm minus PC-MORL-3,0.1561113399783822,0.01554700976177764,0.14069364935041198,0.1712028631269557
+PC-MORL-3 warm,0,acquisition,controllable_energy_mj,warm minus PC-MORL-3,1.012895530282289,1.8338014094311175,-0.41929238157188464,2.409823060796378
+PC-MORL-3 warm,0,acquisition,du_cu_load_imbalance,warm minus PC-MORL-3,0.24162881234453765,0.02372470234135228,0.21668072560923773,0.2635524707836491
+PC-MORL-3 warm,0,acquisition,normalized_requested_utility,warm minus PC-MORL-3,-0.08913753431379771,0.0014024636120152012,-0.09074303166466936,-0.0876652472796291
+PC-MORL-3 warm,0,acquisition,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,acquisition,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,acquisition,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,acquisition,intervention_rate,warm minus PC-MORL-3,0.24286249999999998,0.015951998307422183,0.22570399305555558,0.25759184027777776
+PC-MORL-3 warm,0,acquisition,unsafe_probability_mass,warm minus PC-MORL-3,0.24127272849011705,0.016357217899562695,0.22362661982144927,0.2573216702866682
+PC-MORL-3 warm,0,primary retention,odu_utilisation,warm minus PC-MORL-3,0.016760497559193115,0.013915691613715994,0.005340457657985387,0.031073058740297956
+PC-MORL-3 warm,0,primary retention,controllable_energy_mj,warm minus PC-MORL-3,2.0990737968048085,1.0959777453301016,1.0286841663048192,2.995298015455913
+PC-MORL-3 warm,0,primary retention,du_cu_load_imbalance,warm minus PC-MORL-3,0.02697973687973283,0.022468445680049305,0.008633442156309888,0.05023539183688651
+PC-MORL-3 warm,0,primary retention,normalized_requested_utility,warm minus PC-MORL-3,-0.001491677232783031,0.001808668517496647,-0.0032056024373704425,0.00014505244119263113
+PC-MORL-3 warm,0,primary retention,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,primary retention,intervention_rate,warm minus PC-MORL-3,0.04486777777777778,0.02005443172828501,0.026067666666666673,0.06402562499999999
+PC-MORL-3 warm,0,primary retention,unsafe_probability_mass,warm minus PC-MORL-3,0.04487566690424431,0.019990072614102086,0.02627674495047832,0.0647325488634936
+PC-MORL-3 warm,0,supplementary retention,odu_utilisation,warm minus PC-MORL-3,0.03452542387280199,0.019367146427585732,0.018187986564719014,0.053628301835170485
+PC-MORL-3 warm,0,supplementary retention,controllable_energy_mj,warm minus PC-MORL-3,3.050351271971655,1.2108559174723625,1.8085562896938754,4.043170731403806
+PC-MORL-3 warm,0,supplementary retention,du_cu_load_imbalance,warm minus PC-MORL-3,0.055276927332524796,0.03086247750300651,0.029100657025873618,0.08613081262425125
+PC-MORL-3 warm,0,supplementary retention,normalized_requested_utility,warm minus PC-MORL-3,-0.005648077512127805,0.002581863106074017,-0.007854190250476402,-0.0029774695592611703
+PC-MORL-3 warm,0,supplementary retention,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,0,supplementary retention,intervention_rate,warm minus PC-MORL-3,0.08281111111111113,0.021107259151507306,0.059510092592592594,0.09568907407407409
+PC-MORL-3 warm,0,supplementary retention,unsafe_probability_mass,warm minus PC-MORL-3,0.08312356472240344,0.01992186946896498,0.06135075866002796,0.09413582671966446
+PC-MORL-3 warm,200,primary retention,odu_utilisation,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,controllable_energy_mj,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,du_cu_load_imbalance,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,normalized_requested_utility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,intervention_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,unsafe_probability_mass,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,odu_utilisation,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,controllable_energy_mj,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,du_cu_load_imbalance,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,normalized_requested_utility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,intervention_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,unsafe_probability_mass,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,acquisition,odu_utilisation,warm minus APC-3,0.11710072337181512,0.004411098667075761,0.11221708379870976,0.12115288959100012
+PC-MORL-3 warm,200,acquisition,controllable_energy_mj,warm minus APC-3,-2.9394657454329383,0.8673477028611156,-3.6321187566722397,-2.2711379156705793
+PC-MORL-3 warm,200,acquisition,du_cu_load_imbalance,warm minus APC-3,0.18390531869025684,0.006950938867574818,0.17606082468465586,0.19057962241918253
+PC-MORL-3 warm,200,acquisition,normalized_requested_utility,warm minus APC-3,-0.08347829638895114,0.0022555326133535864,-0.08520460837255463,-0.08069822991233601
+PC-MORL-3 warm,200,acquisition,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,acquisition,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,acquisition,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,acquisition,intervention_rate,warm minus APC-3,0.18155555555555555,0.015385319340698712,0.166025,0.19267152777777777
+PC-MORL-3 warm,200,acquisition,unsafe_probability_mass,warm minus APC-3,0.22054758072333105,0.012629408843594427,0.20921388688817302,0.23076467650183655
+PC-MORL-3 warm,200,primary retention,odu_utilisation,warm minus APC-3,0.036456176317897104,0.014336079427204397,0.02373775685508634,0.04461359194418621
+PC-MORL-3 warm,200,primary retention,controllable_energy_mj,warm minus APC-3,4.213154760159195,1.6426609242444996,2.9703249472561293,5.576282075728511
+PC-MORL-3 warm,200,primary retention,du_cu_load_imbalance,warm minus APC-3,0.05889147691912097,0.022980050512301228,0.03842016332696362,0.07156092580924404
+PC-MORL-3 warm,200,primary retention,normalized_requested_utility,warm minus APC-3,0.0009863385945926854,0.001221991081137251,-6.660370452435931e-06,0.0021969148496988823
+PC-MORL-3 warm,200,primary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,intervention_rate,warm minus APC-3,0.046290000000000005,0.025982247906022295,0.028705555555555554,0.06788531944444444
+PC-MORL-3 warm,200,primary retention,unsafe_probability_mass,warm minus APC-3,0.05788111057975825,0.02083760270993458,0.04302138392955253,0.07681579025679831
+PC-MORL-3 warm,200,supplementary retention,odu_utilisation,warm minus APC-3,0.03377500956367563,0.012576729009280618,0.020925330319669505,0.04175686823435952
+PC-MORL-3 warm,200,supplementary retention,controllable_energy_mj,warm minus APC-3,5.018080273208789,1.0917997527930257,3.8357341730347465,5.589007325388685
+PC-MORL-3 warm,200,supplementary retention,du_cu_load_imbalance,warm minus APC-3,0.05438062432474538,0.01979966969510828,0.034003654327436565,0.06588532751557977
+PC-MORL-3 warm,200,supplementary retention,normalized_requested_utility,warm minus APC-3,-0.008949698185490724,0.001853208308920897,-0.00998854716937014,-0.006921845130268116
+PC-MORL-3 warm,200,supplementary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,intervention_rate,warm minus APC-3,0.05552962962962964,0.020419118522467316,0.04201805555555555,0.07423712962962963
+PC-MORL-3 warm,200,supplementary retention,unsafe_probability_mass,warm minus APC-3,0.06430549291384459,0.017669008336615295,0.05358351250266354,0.08088937816894386
+PC-MORL-3 warm,200,acquisition,odu_utilisation,warm minus PC-MORL-3,0.1561113399783822,0.01554700976177764,0.14069364935041198,0.1712028631269557
+PC-MORL-3 warm,200,acquisition,controllable_energy_mj,warm minus PC-MORL-3,1.012895530282289,1.8338014094311175,-0.41929238157188464,2.409823060796378
+PC-MORL-3 warm,200,acquisition,du_cu_load_imbalance,warm minus PC-MORL-3,0.24162881234453765,0.02372470234135228,0.21668072560923773,0.2635524707836491
+PC-MORL-3 warm,200,acquisition,normalized_requested_utility,warm minus PC-MORL-3,-0.08913753431379771,0.0014024636120152012,-0.09074303166466936,-0.0876652472796291
+PC-MORL-3 warm,200,acquisition,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,acquisition,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,acquisition,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,acquisition,intervention_rate,warm minus PC-MORL-3,0.24286249999999998,0.015951998307422183,0.22570399305555558,0.25759184027777776
+PC-MORL-3 warm,200,acquisition,unsafe_probability_mass,warm minus PC-MORL-3,0.24127272849011705,0.016357217899562695,0.22362661982144927,0.2573216702866682
+PC-MORL-3 warm,200,primary retention,odu_utilisation,warm minus PC-MORL-3,0.016760497559193115,0.013915691613715994,0.005340457657985387,0.031073058740297956
+PC-MORL-3 warm,200,primary retention,controllable_energy_mj,warm minus PC-MORL-3,2.0990737968048085,1.0959777453301016,1.0286841663048192,2.995298015455913
+PC-MORL-3 warm,200,primary retention,du_cu_load_imbalance,warm minus PC-MORL-3,0.02697973687973283,0.022468445680049305,0.008633442156309888,0.05023539183688651
+PC-MORL-3 warm,200,primary retention,normalized_requested_utility,warm minus PC-MORL-3,-0.001491677232783031,0.001808668517496647,-0.0032056024373704425,0.00014505244119263113
+PC-MORL-3 warm,200,primary retention,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,primary retention,intervention_rate,warm minus PC-MORL-3,0.04486777777777778,0.02005443172828501,0.026067666666666673,0.06402562499999999
+PC-MORL-3 warm,200,primary retention,unsafe_probability_mass,warm minus PC-MORL-3,0.04487566690424431,0.019990072614102086,0.02627674495047832,0.0647325488634936
+PC-MORL-3 warm,200,supplementary retention,odu_utilisation,warm minus PC-MORL-3,0.03452542387280199,0.019367146427585732,0.018187986564719014,0.053628301835170485
+PC-MORL-3 warm,200,supplementary retention,controllable_energy_mj,warm minus PC-MORL-3,3.050351271971655,1.2108559174723625,1.8085562896938754,4.043170731403806
+PC-MORL-3 warm,200,supplementary retention,du_cu_load_imbalance,warm minus PC-MORL-3,0.055276927332524796,0.03086247750300651,0.029100657025873618,0.08613081262425125
+PC-MORL-3 warm,200,supplementary retention,normalized_requested_utility,warm minus PC-MORL-3,-0.005648077512127805,0.002581863106074017,-0.007854190250476402,-0.0029774695592611703
+PC-MORL-3 warm,200,supplementary retention,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,200,supplementary retention,intervention_rate,warm minus PC-MORL-3,0.08281111111111113,0.021107259151507306,0.059510092592592594,0.09568907407407409
+PC-MORL-3 warm,200,supplementary retention,unsafe_probability_mass,warm minus PC-MORL-3,0.08312356472240344,0.01992186946896498,0.06135075866002796,0.09413582671966446
+PC-MORL-3 warm,600,primary retention,odu_utilisation,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,controllable_energy_mj,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,du_cu_load_imbalance,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,normalized_requested_utility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,intervention_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,unsafe_probability_mass,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,odu_utilisation,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,controllable_energy_mj,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,du_cu_load_imbalance,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,normalized_requested_utility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,intervention_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,unsafe_probability_mass,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,acquisition,odu_utilisation,warm minus APC-3,0.11710072337181512,0.004411098667075761,0.11221708379870976,0.12115288959100012
+PC-MORL-3 warm,600,acquisition,controllable_energy_mj,warm minus APC-3,-2.9394657454329383,0.8673477028611156,-3.6321187566722397,-2.2711379156705793
+PC-MORL-3 warm,600,acquisition,du_cu_load_imbalance,warm minus APC-3,0.18390531869025684,0.006950938867574818,0.17606082468465586,0.19057962241918253
+PC-MORL-3 warm,600,acquisition,normalized_requested_utility,warm minus APC-3,-0.08347829638895114,0.0022555326133535864,-0.08520460837255463,-0.08069822991233601
+PC-MORL-3 warm,600,acquisition,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,acquisition,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,acquisition,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,acquisition,intervention_rate,warm minus APC-3,0.18155555555555555,0.015385319340698712,0.166025,0.19267152777777777
+PC-MORL-3 warm,600,acquisition,unsafe_probability_mass,warm minus APC-3,0.22054758072333105,0.012629408843594427,0.20921388688817302,0.23076467650183655
+PC-MORL-3 warm,600,primary retention,odu_utilisation,warm minus APC-3,0.036456176317897104,0.014336079427204397,0.02373775685508634,0.04461359194418621
+PC-MORL-3 warm,600,primary retention,controllable_energy_mj,warm minus APC-3,4.213154760159195,1.6426609242444996,2.9703249472561293,5.576282075728511
+PC-MORL-3 warm,600,primary retention,du_cu_load_imbalance,warm minus APC-3,0.05889147691912097,0.022980050512301228,0.03842016332696362,0.07156092580924404
+PC-MORL-3 warm,600,primary retention,normalized_requested_utility,warm minus APC-3,0.0009863385945926854,0.001221991081137251,-6.660370452435931e-06,0.0021969148496988823
+PC-MORL-3 warm,600,primary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,intervention_rate,warm minus APC-3,0.046290000000000005,0.025982247906022295,0.028705555555555554,0.06788531944444444
+PC-MORL-3 warm,600,primary retention,unsafe_probability_mass,warm minus APC-3,0.05788111057975825,0.02083760270993458,0.04302138392955253,0.07681579025679831
+PC-MORL-3 warm,600,supplementary retention,odu_utilisation,warm minus APC-3,0.03377500956367563,0.012576729009280618,0.020925330319669505,0.04175686823435952
+PC-MORL-3 warm,600,supplementary retention,controllable_energy_mj,warm minus APC-3,5.018080273208789,1.0917997527930257,3.8357341730347465,5.589007325388685
+PC-MORL-3 warm,600,supplementary retention,du_cu_load_imbalance,warm minus APC-3,0.05438062432474538,0.01979966969510828,0.034003654327436565,0.06588532751557977
+PC-MORL-3 warm,600,supplementary retention,normalized_requested_utility,warm minus APC-3,-0.008949698185490724,0.001853208308920897,-0.00998854716937014,-0.006921845130268116
+PC-MORL-3 warm,600,supplementary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,intervention_rate,warm minus APC-3,0.05552962962962964,0.020419118522467316,0.04201805555555555,0.07423712962962963
+PC-MORL-3 warm,600,supplementary retention,unsafe_probability_mass,warm minus APC-3,0.06430549291384459,0.017669008336615295,0.05358351250266354,0.08088937816894386
+PC-MORL-3 warm,600,acquisition,odu_utilisation,warm minus PC-MORL-3,0.1561113399783822,0.01554700976177764,0.14069364935041198,0.1712028631269557
+PC-MORL-3 warm,600,acquisition,controllable_energy_mj,warm minus PC-MORL-3,1.012895530282289,1.8338014094311175,-0.41929238157188464,2.409823060796378
+PC-MORL-3 warm,600,acquisition,du_cu_load_imbalance,warm minus PC-MORL-3,0.24162881234453765,0.02372470234135228,0.21668072560923773,0.2635524707836491
+PC-MORL-3 warm,600,acquisition,normalized_requested_utility,warm minus PC-MORL-3,-0.08913753431379771,0.0014024636120152012,-0.09074303166466936,-0.0876652472796291
+PC-MORL-3 warm,600,acquisition,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,acquisition,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,acquisition,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,acquisition,intervention_rate,warm minus PC-MORL-3,0.24286249999999998,0.015951998307422183,0.22570399305555558,0.25759184027777776
+PC-MORL-3 warm,600,acquisition,unsafe_probability_mass,warm minus PC-MORL-3,0.24127272849011705,0.016357217899562695,0.22362661982144927,0.2573216702866682
+PC-MORL-3 warm,600,primary retention,odu_utilisation,warm minus PC-MORL-3,0.016760497559193115,0.013915691613715994,0.005340457657985387,0.031073058740297956
+PC-MORL-3 warm,600,primary retention,controllable_energy_mj,warm minus PC-MORL-3,2.0990737968048085,1.0959777453301016,1.0286841663048192,2.995298015455913
+PC-MORL-3 warm,600,primary retention,du_cu_load_imbalance,warm minus PC-MORL-3,0.02697973687973283,0.022468445680049305,0.008633442156309888,0.05023539183688651
+PC-MORL-3 warm,600,primary retention,normalized_requested_utility,warm minus PC-MORL-3,-0.001491677232783031,0.001808668517496647,-0.0032056024373704425,0.00014505244119263113
+PC-MORL-3 warm,600,primary retention,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,primary retention,intervention_rate,warm minus PC-MORL-3,0.04486777777777778,0.02005443172828501,0.026067666666666673,0.06402562499999999
+PC-MORL-3 warm,600,primary retention,unsafe_probability_mass,warm minus PC-MORL-3,0.04487566690424431,0.019990072614102086,0.02627674495047832,0.0647325488634936
+PC-MORL-3 warm,600,supplementary retention,odu_utilisation,warm minus PC-MORL-3,0.03452542387280199,0.019367146427585732,0.018187986564719014,0.053628301835170485
+PC-MORL-3 warm,600,supplementary retention,controllable_energy_mj,warm minus PC-MORL-3,3.050351271971655,1.2108559174723625,1.8085562896938754,4.043170731403806
+PC-MORL-3 warm,600,supplementary retention,du_cu_load_imbalance,warm minus PC-MORL-3,0.055276927332524796,0.03086247750300651,0.029100657025873618,0.08613081262425125
+PC-MORL-3 warm,600,supplementary retention,normalized_requested_utility,warm minus PC-MORL-3,-0.005648077512127805,0.002581863106074017,-0.007854190250476402,-0.0029774695592611703
+PC-MORL-3 warm,600,supplementary retention,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,600,supplementary retention,intervention_rate,warm minus PC-MORL-3,0.08281111111111113,0.021107259151507306,0.059510092592592594,0.09568907407407409
+PC-MORL-3 warm,600,supplementary retention,unsafe_probability_mass,warm minus PC-MORL-3,0.08312356472240344,0.01992186946896498,0.06135075866002796,0.09413582671966446
+PC-MORL-3 warm,2000,primary retention,odu_utilisation,adapted minus own original two-objective,-0.029572616002067096,0.026873548491214053,-0.04637294280862435,-0.013446601729020473
+PC-MORL-3 warm,2000,primary retention,controllable_energy_mj,adapted minus own original two-objective,-0.7452041466745721,1.710411283627707,-2.327837156397394,0.5039411128523392
+PC-MORL-3 warm,2000,primary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.04777925821489754,0.04340685622071164,-0.07467318993598714,-0.021850724241167237
+PC-MORL-3 warm,2000,primary retention,normalized_requested_utility,adapted minus own original two-objective,-0.003928440526783306,0.006263224024264141,-0.009603143746844532,-0.0004063455263792112
+PC-MORL-3 warm,2000,primary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,primary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,primary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,primary retention,intervention_rate,adapted minus own original two-objective,-0.06335166666666668,0.04700616661673233,-0.096580125,-0.025759361111111115
+PC-MORL-3 warm,2000,primary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.061815171253396035,0.04740399515963213,-0.09661411809832955,-0.024513754496516025
+PC-MORL-3 warm,2000,supplementary retention,odu_utilisation,adapted minus own original two-objective,-0.04159727444251378,0.030735538482817064,-0.062177419424470935,-0.018166865059485067
+PC-MORL-3 warm,2000,supplementary retention,controllable_energy_mj,adapted minus own original two-objective,-0.2874821204540482,1.9554984952289514,-2.2719211673666697,1.221897438430623
+PC-MORL-3 warm,2000,supplementary retention,du_cu_load_imbalance,adapted minus own original two-objective,-0.06681157844795114,0.04903196228755604,-0.09952454838713003,-0.029521146007411993
+PC-MORL-3 warm,2000,supplementary retention,normalized_requested_utility,adapted minus own original two-objective,-0.0007650469296311655,0.006064140754693193,-0.006995189564703953,0.00422071754450619
+PC-MORL-3 warm,2000,supplementary retention,five_slot_feasible,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,supplementary retention,ts_feasibility,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,supplementary retention,fallback_rate,adapted minus own original two-objective,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,supplementary retention,intervention_rate,adapted minus own original two-objective,-0.07375555555555556,0.046153123765714205,-0.10082222222222222,-0.03731472222222223
+PC-MORL-3 warm,2000,supplementary retention,unsafe_probability_mass,adapted minus own original two-objective,-0.07274146015096189,0.04680982131646588,-0.10148495233961828,-0.03672706026138944
+PC-MORL-3 warm,2000,acquisition,odu_utilisation,warm minus APC-3,-0.02229826984378613,0.048996871539658975,-0.05570395436479401,0.01511347286924868
+PC-MORL-3 warm,2000,acquisition,controllable_energy_mj,warm minus APC-3,-2.9040826707962735,3.664846815151163,-6.7805478683978855,0.023189397360927604
+PC-MORL-3 warm,2000,acquisition,du_cu_load_imbalance,warm minus APC-3,-0.02619970387452179,0.07261407538789794,-0.07106980002892728,0.029820212978627393
+PC-MORL-3 warm,2000,acquisition,normalized_requested_utility,warm minus APC-3,-0.008737952082769824,0.009491003537714185,-0.017239787182749867,-0.0024762975903780556
+PC-MORL-3 warm,2000,acquisition,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,acquisition,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,acquisition,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,acquisition,intervention_rate,warm minus APC-3,-0.04831388888888888,0.05820780138745245,-0.09148749999999997,0.002023124999999989
+PC-MORL-3 warm,2000,acquisition,unsafe_probability_mass,warm minus APC-3,-0.009019906675881317,0.0570436082688125,-0.04961631400045883,0.0394235634058395
+PC-MORL-3 warm,2000,primary retention,odu_utilisation,warm minus APC-3,0.006883560315830007,0.022831205362797376,-0.008513348281851775,0.0233791843700719
+PC-MORL-3 warm,2000,primary retention,controllable_energy_mj,warm minus APC-3,3.4679506134846236,2.522947076600835,1.526476377872303,5.972987795079014
+PC-MORL-3 warm,2000,primary retention,du_cu_load_imbalance,warm minus APC-3,0.011112218704223433,0.03680114151809711,-0.01350442940137972,0.03811529535992916
+PC-MORL-3 warm,2000,primary retention,normalized_requested_utility,warm minus APC-3,-0.0029421019321906215,0.0062486168438380665,-0.008837255914824486,0.0005373606552692482
+PC-MORL-3 warm,2000,primary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,primary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,primary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,primary retention,intervention_rate,warm minus APC-3,-0.017061666666666666,0.04896055912670933,-0.057197708333333326,0.02497398611111111
+PC-MORL-3 warm,2000,primary retention,unsafe_probability_mass,warm minus APC-3,-0.003934060673637785,0.04566230101283288,-0.03944915038683112,0.03657092047867926
+PC-MORL-3 warm,2000,supplementary retention,odu_utilisation,warm minus APC-3,-0.007822264878838156,0.02817769364846511,-0.026762459250767215,0.014888507974754888
+PC-MORL-3 warm,2000,supplementary retention,controllable_energy_mj,warm minus APC-3,4.730598152754741,2.242904612235878,2.3725124579751715,6.608384779867085
+PC-MORL-3 warm,2000,supplementary retention,du_cu_load_imbalance,warm minus APC-3,-0.012430954123205776,0.04457082419072751,-0.042052178817424735,0.023261619640500268
+PC-MORL-3 warm,2000,supplementary retention,normalized_requested_utility,warm minus APC-3,-0.00971474511512189,0.006578284706912934,-0.016574801260763293,-0.003936452610825753
+PC-MORL-3 warm,2000,supplementary retention,five_slot_feasible,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,supplementary retention,ts_feasibility,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,supplementary retention,fallback_rate,warm minus APC-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,supplementary retention,intervention_rate,warm minus APC-3,-0.018225925925925927,0.04171933264146711,-0.047913333333333336,0.014211111111111103
+PC-MORL-3 warm,2000,supplementary retention,unsafe_probability_mass,warm minus APC-3,-0.008435967237117304,0.04197247747474733,-0.036080763596146266,0.025230262107229198
+PC-MORL-3 warm,2000,acquisition,odu_utilisation,warm minus PC-MORL-3,0.016712346762780928,0.05534793669084262,-0.029393789347726858,0.06152480635788266
+PC-MORL-3 warm,2000,acquisition,controllable_energy_mj,warm minus PC-MORL-3,1.0482786049189539,3.0770935058341484,-2.3233073026432955,3.2648436741806495
+PC-MORL-3 warm,2000,acquisition,du_cu_load_imbalance,warm minus PC-MORL-3,0.03152378977975898,0.07995374749398874,-0.029220306908575234,0.10080546533380934
+PC-MORL-3 warm,2000,acquisition,normalized_requested_utility,warm minus PC-MORL-3,-0.0143971900076164,0.00973758339291828,-0.02205605253891495,-0.007388948166531981
+PC-MORL-3 warm,2000,acquisition,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,acquisition,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,acquisition,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,acquisition,intervention_rate,warm minus PC-MORL-3,0.012993055555555553,0.059852900772667465,-0.03560052083333333,0.0595795486111111
+PC-MORL-3 warm,2000,acquisition,unsafe_probability_mass,warm minus PC-MORL-3,0.011705241090904667,0.06077279453712012,-0.036359399501805695,0.057834963340657665
+PC-MORL-3 warm,2000,primary retention,odu_utilisation,warm minus PC-MORL-3,-0.012812118442873987,0.027635700153736033,-0.03442100259497348,0.007412675107663183
+PC-MORL-3 warm,2000,primary retention,controllable_energy_mj,warm minus PC-MORL-3,1.353869650130236,1.714550934397852,0.20584757387464037,2.8372855109809483
+PC-MORL-3 warm,2000,primary retention,du_cu_load_imbalance,warm minus PC-MORL-3,-0.020799521335164713,0.04476023811705839,-0.055778955690970015,0.01181743150929527
+PC-MORL-3 warm,2000,primary retention,normalized_requested_utility,warm minus PC-MORL-3,-0.005420117759566338,0.005804219788317811,-0.011067557454438963,-0.0017218770456008294
+PC-MORL-3 warm,2000,primary retention,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,primary retention,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,primary retention,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,primary retention,intervention_rate,warm minus PC-MORL-3,-0.018483888888888893,0.051575727502005356,-0.05974334722222223,0.020801833333333332
+PC-MORL-3 warm,2000,primary retention,unsafe_probability_mass,warm minus PC-MORL-3,-0.01693950434915172,0.05283341085717494,-0.05832498227254088,0.022780013731254302
+PC-MORL-3 warm,2000,supplementary retention,odu_utilisation,warm minus PC-MORL-3,-0.007071850569711789,0.03221436938643412,-0.029586310951301348,0.024908298941329128
+PC-MORL-3 warm,2000,supplementary retention,controllable_energy_mj,warm minus PC-MORL-3,2.7628691515176067,2.0755219696289315,0.5830113510670559,4.336033180578026
+PC-MORL-3 warm,2000,supplementary retention,du_cu_load_imbalance,warm minus PC-MORL-3,-0.011534651115426344,0.05185135039998067,-0.046977184956570495,0.03993172249992682
+PC-MORL-3 warm,2000,supplementary retention,normalized_requested_utility,warm minus PC-MORL-3,-0.006413124441758971,0.006041406167919731,-0.012457998802015629,-0.0007109082244864138
+PC-MORL-3 warm,2000,supplementary retention,five_slot_feasible,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,supplementary retention,ts_feasibility,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,supplementary retention,fallback_rate,warm minus PC-MORL-3,0.0,0.0,0.0,0.0
+PC-MORL-3 warm,2000,supplementary retention,intervention_rate,warm minus PC-MORL-3,0.009055555555555553,0.039714725788357705,-0.015803888888888895,0.03822333333333332
+PC-MORL-3 warm,2000,supplementary retention,unsafe_probability_mass,warm minus PC-MORL-3,0.010382104571441545,0.04199912087229438,-0.015564227649501997,0.042003078941839335

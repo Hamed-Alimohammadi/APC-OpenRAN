@@ -1,0 +1,7 @@
+method,metric,mean_change,sd,interactions_millions,existing_specialists_changed,composer_or_gate_retrained
+APC,odu_utilisation,0.0,0.0,9,0,0
+APC,controllable_energy_mj,0.0,0.0,9,0,0
+PC-MORL,odu_utilisation,-0.016760497559193052,0.013915691613716002,27,1,1
+PC-MORL,controllable_energy_mj,-2.0990737968048068,1.0959777453301018,27,1,1
+LG-PMoE,odu_utilisation,-0.011584947582955096,0.009334237864205888,27,0,1
+LG-PMoE,controllable_energy_mj,-1.3100403483959364,1.2291806899130595,27,0,1

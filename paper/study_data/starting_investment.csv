@@ -1,0 +1,4 @@
+method,sunk_policy_gate_interactions,sunk_U_E_specialist_interactions
+APC-2,0,18000000
+PC-MORL-2,27000000,0
+LG-PMoE-2,27000000,18000000
