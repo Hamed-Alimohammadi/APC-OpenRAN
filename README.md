@@ -17,6 +17,8 @@ research, please cite the accompanying APC paper.** To help others
 reproduce your work, please also link to this repository and identify
 the commit you used.
 
+The paper details will be available here once it is published online.
+
 ## Quick start
 
 The project runs on CPU and includes 27 specialist checkpoints, 54 learned
