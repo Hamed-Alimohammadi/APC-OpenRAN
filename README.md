@@ -28,10 +28,9 @@ models without training or downloading additional data. Keep the
 
 **Platform compatibility:** We tested this project on Windows with Python
 3.11 and CPU-only PyTorch. Linux and macOS are untested and may require
-minor adjustments, such as replacing Windows backslashes (`\`) with
-forward slashes (`/`) in `paper/checkpoint_registry.csv`.
+minor adjustments. Checkpoint paths use forward slashes.
 
-Run from this directory. Use Python 3.11 (tested on Windows, CPU).
+Run the commands below from the project directory.
 On Windows choose a short checkout path such as C:\src\APC.
 
 ```sh
@@ -130,6 +129,27 @@ positive relative miss over active targets and all five slots, multiplied
 by 100. Successful macros contribute zero. Exact satisfaction allows only
 1e-12 in the native units. Relative violations can exceed 100%.
 
+### Feasibility witnesses
+
+[U+E](paper/kpi_bound/placement_U+E.csv) and
+[E+L](paper/kpi_bound/placement_E+L.csv) each give one fixed placement
+for every slot under moderate collective bounds. In `actions_by_RU`, discard
+the initial letter `a` and read the 100 digits as a string. Digit positions
+0 to 99 are O-RU IDs, independent of processing order. Actions are
+0 fully distributed, 1 DU-dominant, 2 hybrid and 3 fully centralised.
+TS runs from 0 to 4. Every O-RU starts at action 1 before TS0.
+Carry its previous action into each subsequent slot. Controllable energy
+includes migration from that previous action, including the initial placement.
+
+The placement files show processing order 0. The [checks for all 20
+validation orders](paper/kpi_bound/witness_checks.csv) use the same assignments.
+Each active margin is positive in all five slots, with zero physical violations.
+For U the margin is achieved minus target. For E and L it is target minus
+achieved. Inactive margins need not be positive. The moderate endpoint is
+the strictest, so the assignments also establish feasibility for the subsets
+and all intermediate and relaxed targets. These are constructive examples,
+not policy scores. See the [mask classification](paper/kpi_bound/feasibility.csv).
+
 Example for the stress case with all targets active:
 
 ```sh
@@ -215,7 +235,31 @@ with 20 validation macros per candidate. Bound-conditioned selection used
 compatible-context satisfaction before utility. The paper's final test
 seed was 2026, separate from the examples.
 
+### Warm-start acquisition and Table XI(b)
+
+The acquisition rows of [warm_start_absolute.csv](paper/study_data/warm_start_absolute.csv)
+average eight requests equally (INT01 through INT07 and INT19).
+For Table XI(b), use the [L-only summary](paper/study_data/warm_start_L_only.csv)
+and [nine cell means per method and budget](paper/study_data/warm_start_L_only_per_cell.csv).
+The request is T23-ACQ-INT19 in the expansion bank and INT19 in the
+evaluation records, with (U, E, L) weights (0, 0, 1).
+
+The cumulative budgets of 0, 200, 600 and 2,000 macros correspond to
+0, 100,000, 300,000 and 1,000,000 placement decisions per cell. The
+selected checkpoint can precede its budget. Repeated job IDs identify
+reused evaluations. Each cell averages 20 paired macros. The summary
+reports the equal-cell mean and sample SD across nine cells. Small
+positive SDs may round to zero.
+
 ### Reading the retained results
+
+- [Specialist training progress](paper/study_data/S1_specialist_training_progress_source.csv)
+  covers 540 candidate checkpoints. The checkpoint column links only
+  the 27 bundled selections. Other rows retain their original checkpoint
+  hashes and macro numbers for identification.
+- In the geometric comparison CSVs, APC arithmetic denotes APC and
+  APC geometric denotes the geometric comparator using the same specialists.
+  BC-PPO in the model registry denotes BC-PC-MORL.
 
 - [KPI aggregate](paper/kpi_bound/aggregate.csv) uses the five feasible
   masks and three preferences per level. [Stress results](paper/kpi_bound/stress.csv)
