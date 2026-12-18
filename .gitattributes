@@ -1,0 +1,5 @@
+*.pt binary
+*.csv text eol=lf
+*.py text eol=lf
+
+results/kpi_bounds/per_ts_kpi_bounds.csv -text
