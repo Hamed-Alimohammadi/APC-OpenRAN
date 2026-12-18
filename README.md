@@ -26,6 +26,11 @@ baseline checkpoints and [paper results](paper/). You can evaluate the
 models without training or downloading additional data. Keep the
 `paper/` folder in place because the launcher reads its checkpoint registry.
 
+**Platform compatibility:** We tested this project on Windows with Python
+3.11 and CPU-only PyTorch. Linux and macOS are untested and may require
+minor adjustments, such as replacing Windows backslashes (`\`) with
+forward slashes (`/`) in `paper/checkpoint_registry.csv`.
+
 Run from this directory. Use Python 3.11 (tested on Windows, CPU).
 On Windows choose a short checkout path such as C:\src\APC.
 
